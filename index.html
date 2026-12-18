@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السيرة الذاتية | راشد نصرالدين</title>
+<meta name="description" content="سيرة ذاتية إلكترونية بصفحة واحدة: نبذة، خبرات، مهارات، شهادات، ومشاريع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { cairo: ['Cairo','sans-serif'] },
+  colors: { brand: { DEFAULT:'#0e8a9b', dark:'#0a6573', ink:'#1d2b34', soft:'#e8f6f8' } }
+}}};
+</script>
+<!--
+  ✏️ للتعديل: غيّر النصوص مباشرة داخل الأقسام أدناه.
+  🖼️ ضع صورتك/اللوجو في نفس المجلد باسم logo.png
+-->
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { font-family: 'Cairo', sans-serif; background:#f6f9fa; color:#1d2b34; }
+  .card { background:#fff; border:1px solid #e3ecef; border-radius:18px; }
+  .sec-title { font-weight:900; font-size:1.75rem; text-align:center; color:#1d2b34; }
+  .sec-sub { text-align:center; color:#6b7c85; margin-top:.25rem; margin-bottom:2.5rem; }
+  .chip { display:inline-flex; align-items:center; gap:.4rem; background:#fff; border:1px solid #d5e4e8; color:#33474f; border-radius:10px; padding:.35rem .8rem; font-size:.85rem; font-weight:600; }
+  .chip::before { content:''; width:8px; height:8px; border-radius:50%; background:#0e8a9b; }
+  .bar-fill { width:0; transition: width 1.1s cubic-bezier(.2,.8,.2,1); }
+  .tl { position:relative; padding-inline-end:2rem; border-inline-end:2px solid #cfe3e7; }
+  .tl-dot { position:absolute; inset-inline-end:-9px; top:.45rem; width:16px; height:16px; border-radius:50%; background:#0e8a9b; border:4px solid #e8f6f8; }
+  .hero-ring { background: conic-gradient(from 200deg, #0e8a9b, #1d2b34, #38c3d4, #0e8a9b); padding:6px; border-radius:50%; }
+  .circuit { background-image: radial-gradient(#0e8a9b22 1.5px, transparent 1.5px); background-size: 18px 18px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid #38c3d4; outline-offset:2px; }
+  .nav-link { color:#46606a; font-weight:600; font-size:.95rem; padding:.25rem .1rem; border-bottom:2px solid transparent; transition:.2s; }
+  .nav-link:hover, .nav-link.active { color:#0e8a9b; border-color:#0e8a9b; }
+  @media (prefers-reduced-motion: reduce) { html{scroll-behavior:auto} .bar-fill{transition:none} }
+  @media print {
+    @page { size:A4; margin:12mm; }
+    header, #contact, .no-print { display:none !important; }
+    body { background:#fff; }
+    .card { break-inside:avoid; box-shadow:none; }
+    section { padding-top:1rem !important; padding-bottom:1rem !important; }
+    .bar-fill { width:var(--w) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== الهيدر ========== -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#e3ecef]">
+  <div class="max-w-6xl mx-auto px-4 h-[68px] flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-3">
+      <span class="w-10 h-10 rounded-xl bg-brand text-white grid place-items-center font-black text-lg">ر</span>
+      <span class="font-black text-lg leading-tight">راشد نصرالدين</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-6" aria-label="القائمة الرئيسية">
+      <a class="nav-link" href="#home">الرئيسية</a>
+      <a class="nav-link" href="#experience">الخبرات</a>
+      <a class="nav-link" href="#skills">المهارات</a>
+      <a class="nav-link" href="#education">التعليم</a>
+      <a class="nav-link" href="#projects">المشاريع</a>
+      <a class="nav-link" href="#contact">اتصل بي</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button onclick="window.print()" class="no-print bg-brand hover:bg-brand-dark text-white font-bold text-sm rounded-xl px-4 py-2.5 transition">⬇ تحميل CV</button>
+      <button id="menuBtn" class="lg:hidden w-10 h-10 rounded-xl border border-[#d5e4e8] grid place-items-center" aria-label="فتح القائمة" aria-expanded="false">
+        <svg width="20" height="20" fill="none" stroke="#1d2b34" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden lg:hidden border-t border-[#e3ecef] bg-white px-4 py-3 grid gap-1" aria-label="قائمة الجوال">
+    <a class="py-2 font-semibold" href="#home">الرئيسية</a>
+    <a class="py-2 font-semibold" href="#experience">الخبرات</a>
+    <a class="py-2 font-semibold" href="#skills">المهارات</a>
+    <a class="py-2 font-semibold" href="#education">التعليم</a>
+    <a class="py-2 font-semibold" href="#projects">المشاريع</a>
+    <a class="py-2 font-semibold" href="#contact">اتصل بي</a>
+  </nav>
+</header>
+
+<main>
+<!-- ========== البروفايل والنبذة ========== -->
+<section id="home" class="circuit">
+  <div class="max-w-6xl mx-auto px-4 pt-12 pb-8 grid lg:grid-cols-[1fr_340px] gap-10 items-center">
+    <div class="order-2 lg:order-1">
+      <span class="inline-flex items-center gap-2 bg-brand-soft text-brand-dark text-sm font-bold rounded-full px-3 py-1">
+        <i class="w-2 h-2 rounded-full bg-emerald-500"></i> متاح للمشاريع والتعاون
+      </span>
+      <h1 class="mt-4 text-3xl sm:text-4xl font-black leading-tight">راشد نصرالدين عبدالله نمر</h1>
+      <p class="mt-2 text-xl text-brand-dark font-semibold">مبرمج ومصمم برامج</p>
+      <p class="mt-4 text-[#4b5f68] leading-8 max-w-xl">مصمم برامج وطالب في جامعة كرري، أجمع بين الخبرة في الاتصالات والبرمجة، ولدي دبلوم في نظم المعلومات.</p>
+      <div class="mt-6 flex flex-wrap gap-3 no-print">
+        <a href="#contact" class="bg-brand hover:bg-brand-dark text-white font-bold rounded-xl px-6 py-3 transition">✉ تواصل معي</a>
+        <a href="#projects" class="bg-white border border-[#cfe0e5] hover:border-brand font-bold rounded-xl px-6 py-3 transition">عرض المشاريع</a>
+      </div>
+      <div class="mt-5 flex gap-4 text-[#6b7c85] text-sm font-semibold no-print">
+        <a href="https://wa.me/249116971294" target="_blank" rel="noopener" class="hover:text-brand">واتساب</a><a href="mailto:rashdnsraldyn640@gmail.com" class="hover:text-brand">البريد الإلكتروني</a>
+      </div>
+    </div>
+    <div class="order-1 lg:order-2 mx-auto">
+      <div class="hero-ring w-56 h-56 sm:w-72 sm:h-72">
+        <div class="w-full h-full rounded-full bg-white p-2">
+          <img src="logo.png" alt="الصورة الشخصية" class="w-full h-full rounded-full object-contain bg-white">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- شريط الأرقام -->
+  <div class="max-w-6xl mx-auto px-4 pb-14">
+    <div class="card grid grid-cols-3 gap-6 py-7 px-6 text-center">
+      <div><div class="text-4xl font-black text-brand">3</div><div class="text-sm text-[#6b7c85] font-semibold mt-1">سنوات خبرة ودراسة</div></div>
+      <div><div class="text-4xl font-black text-brand">2</div><div class="text-sm text-[#6b7c85] font-semibold mt-1">مجالان: اتصالات وبرمجة</div></div>
+      <div><div class="text-4xl font-black text-brand">1</div><div class="text-sm text-[#6b7c85] font-semibold mt-1">دبلوم نظم معلومات</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== الخبرات ========== -->
+<section id="experience" class="bg-white border-y border-[#e3ecef] py-16">
+  <div class="max-w-3xl mx-auto px-4">
+    <h2 class="sec-title">الخبرات العملية</h2>
+    <p class="sec-sub">المسيرة المهنية والدراسية</p>
+    <div class="space-y-9">
+      <article class="tl">
+        <span class="tl-dot"></span>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-black text-lg">خبير اتصالات وبرمجة</h3>
+          <span class="text-xs font-bold bg-brand-soft text-brand-dark rounded-md px-3 py-1">الآن</span>
+        </div>
+        <p class="text-brand-dark font-semibold text-sm">الاتصالات وتطوير البرامج</p>
+        <p class="mt-2 text-[#4b5f68] leading-7">عمل في مجالي الاتصالات والبرمجة، وتصميم برامج تلبي احتياجات المستخدمين.</p>
+      </article>
+      <article class="tl">
+        <span class="tl-dot"></span>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-black text-lg">طالب جامعي</h3>
+          <span class="text-xs font-bold bg-brand-soft text-brand-dark rounded-md px-3 py-1">3 سنوات</span>
+        </div>
+        <p class="text-brand-dark font-semibold text-sm">جامعة كرري</p>
+        <p class="mt-2 text-[#4b5f68] leading-7">دراسة جامعية لمدة ثلاث سنوات في مجال التقنية والبرمجة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== المهارات ========== -->
+<section id="skills" class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="sec-title">المهارات والخبرات التقنية</h2>
+    <p class="sec-sub">المجالات التي أعمل فيها</p>
+    <div class="space-y-5">
+      <div><div class="flex justify-between font-bold text-sm mb-2"><span>البرمجة</span><span>85%</span></div>
+        <div class="h-2.5 rounded-full bg-[#dcebee] overflow-hidden"><div class="bar-fill h-full rounded-full bg-gradient-to-l from-brand to-[#38c3d4]" data-w="85%" style="--w:85%"></div></div></div>
+      <div><div class="flex justify-between font-bold text-sm mb-2"><span>تصميم البرامج</span><span>85%</span></div>
+        <div class="h-2.5 rounded-full bg-[#dcebee] overflow-hidden"><div class="bar-fill h-full rounded-full bg-gradient-to-l from-brand to-[#38c3d4]" data-w="85%" style="--w:85%"></div></div></div>
+      <div><div class="flex justify-between font-bold text-sm mb-2"><span>الاتصالات</span><span>80%</span></div>
+        <div class="h-2.5 rounded-full bg-[#dcebee] overflow-hidden"><div class="bar-fill h-full rounded-full bg-gradient-to-l from-brand to-[#38c3d4]" data-w="80%" style="--w:80%"></div></div></div>
+      <div><div class="flex justify-between font-bold text-sm mb-2"><span>نظم المعلومات</span><span>80%</span></div>
+        <div class="h-2.5 rounded-full bg-[#dcebee] overflow-hidden"><div class="bar-fill h-full rounded-full bg-gradient-to-l from-brand to-[#38c3d4]" data-w="80%" style="--w:80%"></div></div></div>
+    </div>
+    <div class="mt-9 flex flex-wrap justify-center gap-2.5">
+      <span class="chip">البرمجة</span><span class="chip">تصميم البرامج</span><span class="chip">الاتصالات</span><span class="chip">نظم المعلومات</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== التعليم والشهادات ========== -->
+<section id="education" class="bg-white border-y border-[#e3ecef] py-16">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="sec-title">التعليم والشهادات</h2>
+    <p class="sec-sub">المؤهلات الأكاديمية</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card p-6">
+        <h3 class="font-black text-lg mb-4 flex items-center gap-2"><span class="w-9 h-9 rounded-xl bg-brand-soft grid place-items-center">🎓</span> التعليم الأكاديمي</h3>
+        <div><p class="font-bold">طالب جامعي</p><p class="text-sm text-[#6b7c85]">جامعة كرري (3 سنوات)</p></div>
+      </div>
+      <div class="card p-6">
+        <h3 class="font-black text-lg mb-4 flex items-center gap-2"><span class="w-9 h-9 rounded-xl bg-brand-soft grid place-items-center">🏅</span> الشهادات</h3>
+        <div><p class="font-bold">دبلوم نظم معلومات</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== المشاريع ========== -->
+<section id="projects" class="py-16">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="sec-title">أبرز المشاريع</h2>
+    <p class="sec-sub">مجموعة من الحلول والمنتجات التي قمت بتنفيذها</p>
+    <div class="space-y-5">
+      <article class="card p-4 md:p-5 grid md:grid-cols-[240px_1fr] gap-5 items-center">
+        <div class="h-36 rounded-xl bg-gradient-to-br from-brand-soft to-[#c7e9ee] grid place-items-center text-brand-dark font-black">معاينة المشروع</div>
+        <div><h3 class="font-black text-lg">اسم المشروع الأول</h3>
+          <div class="flex gap-2 my-2"><span class="chip">تقنية</span><span class="chip">تقنية</span></div>
+          <p class="text-[#4b5f68] leading-7 text-sm">وصف موجز للمشكلة التي حلّها المشروع والنتيجة التي تحققت.</p></div>
+      </article>
+      <article class="card p-4 md:p-5 grid md:grid-cols-[240px_1fr] gap-5 items-center">
+        <div class="h-36 rounded-xl bg-gradient-to-br from-brand-soft to-[#c7e9ee] grid place-items-center text-brand-dark font-black">معاينة المشروع</div>
+        <div><h3 class="font-black text-lg">اسم المشروع الثاني</h3>
+          <div class="flex gap-2 my-2"><span class="chip">تقنية</span><span class="chip">تقنية</span></div>
+          <p class="text-[#4b5f68] leading-7 text-sm">وصف موجز للمشكلة التي حلّها المشروع والنتيجة التي تحققت.</p></div>
+      </article>
+      <article class="card p-4 md:p-5 grid md:grid-cols-[240px_1fr] gap-5 items-center">
+        <div class="h-36 rounded-xl bg-gradient-to-br from-brand-soft to-[#c7e9ee] grid place-items-center text-brand-dark font-black">معاينة المشروع</div>
+        <div><h3 class="font-black text-lg">اسم المشروع الثالث</h3>
+          <div class="flex gap-2 my-2"><span class="chip">تقنية</span><span class="chip">تقنية</span></div>
+          <p class="text-[#4b5f68] leading-7 text-sm">وصف موجز للمشكلة التي حلّها المشروع والنتيجة التي تحققت.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== التواصل ========== -->
+<section id="contact" class="pb-16">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="rounded-3xl bg-brand-ink text-white p-7 md:p-10">
+      <h2 class="text-2xl md:text-3xl font-black text-center">هل لديك مشروع أو فرصة تعاون؟</h2>
+      <p class="text-center text-[#a9c0c8] mt-2 mb-7">أرسل رسالة قصيرة وسأرد عليك في أقرب وقت.</p>
+      <form id="contactForm" class="grid md:grid-cols-[1fr_1fr] gap-3 max-w-3xl mx-auto">
+        <input required name="name" placeholder="اسمك" class="rounded-xl px-4 py-3 text-brand-ink bg-white">
+        <input required type="email" name="email" placeholder="بريدك الإلكتروني" class="rounded-xl px-4 py-3 text-brand-ink bg-white" dir="ltr" style="text-align:right">
+        <textarea required name="msg" rows="3" placeholder="اكتب رسالتك" class="md:col-span-2 rounded-xl px-4 py-3 text-brand-ink bg-white"></textarea>
+        <button class="md:col-span-2 bg-brand hover:bg-[#12a3b7] font-bold rounded-xl py-3 transition" type="submit">إرسال الرسالة</button>
+        <p id="formMsg" class="md:col-span-2 text-center text-sm text-[#7fe0ee]" role="status" aria-live="polite"></p>
+      </form>
+      <div class="mt-7 pt-6 border-t border-white/10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-[#cfe0e5]">
+        <a href="https://wa.me/249116971294" target="_blank" rel="noopener" class="hover:text-white" dir="ltr">+249 11 697 1294</a><a href="mailto:rashdnsraldyn640@gmail.com" class="hover:text-white" dir="ltr">rashdnsraldyn640@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== الفوتر ========== -->
+<footer class="bg-white border-t border-[#e3ecef]">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-[#6b7c85]">
+    <div class="flex items-center gap-3">
+      <span class="w-9 h-9 rounded-xl bg-brand text-white grid place-items-center font-black">ر</span>
+      <div><p class="font-black text-brand-ink">راشد نصرالدين</p><p>مبرمج ومصمم برامج</p></div>
+    </div>
+    <nav class="flex flex-wrap justify-center gap-4 font-semibold" aria-label="روابط الفوتر">
+      <a href="#home" class="hover:text-brand">الرئيسية</a><a href="#experience" class="hover:text-brand">الخبرات</a>
+      <a href="#skills" class="hover:text-brand">المهارات</a><a href="#education" class="hover:text-brand">التعليم</a>
+      <a href="#projects" class="hover:text-brand">المشاريع</a>
+    </nav>
+    <p>© <span id="yr"></span> راشد نصرالدين. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<script>
+  // قائمة الجوال
+  const btn = document.getElementById('menuBtn'), mnav = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = mnav.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open);
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mnav.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+
+  // أشرطة المهارات
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.style.width = e.target.dataset.w; io.unobserve(e.target); }
+  }), { threshold: .4 });
+  document.querySelectorAll('.bar-fill').forEach(b => io.observe(b));
+
+  // تمييز الرابط النشط
+  const links = [...document.querySelectorAll('nav .nav-link')];
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section').forEach(s => so.observe(s));
+
+  // نموذج التواصل: يفتح تطبيق البريد برسالة جاهزة (غيّر البريد أدناه)
+  const MY_EMAIL = 'rashdnsraldyn640@gmail.com';
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const body = `${f.get('msg')}\n\n— ${f.get('name')} (${f.get('email')})`;
+    location.href = `mailto:${MY_EMAIL}?subject=${encodeURIComponent('رسالة من موقع السيرة الذاتية')}&body=${encodeURIComponent(body)}`;
+    document.getElementById('formMsg').textContent = 'تم فتح تطبيق البريد لإرسال رسالتك.';
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
